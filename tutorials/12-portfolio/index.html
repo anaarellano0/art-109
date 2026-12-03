@@ -6,6 +6,8 @@
     <title>  Sofia Arellano's Portfolio 
     </title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/baguetteBox.css">
+
     
 </head>
  
@@ -79,55 +81,58 @@
 
                 <div class="flex-container-grid">
 
-                
-                <div class="portfolio-item flex-item-grid">
-                    <img src="images/ps800-1.jpg" alt="Phorography Study"
-    srcset="images/img25smaller1.jpg 640w,
-    images/img50smaller1.jpg 1280w">
-                    <h3>Model Photography</h3>
-                    <p>Photography practice with focus on three models.</p>
-                </div>   
+<div class="flex-container-grid">
 
-                <div class="portfolio-item flex-item-grid">
-                    <img src="images/model.jpg" alt="Model 1">
-                    <h3>Self Portrait</h3>
-                    <p> Self Portrait captured on canon camera and edited via Lightroom </p>
-                    </p>
-                </div>
-    
-                <div class="portfolio-item flex-item-grid">
-                    <img src="images/michelle.jpg" alt="Phorography Study">
-                    <h3>Pet Photography</h3>
-                    <p>Pet Portrait shot through canon camera and edited on Lightroom.</p>
-                </div>   
+    <div class="portfolio-item flex-item-grid">
+        <a href="images/ps800-1.jpg">
+            <img src="images/ps800-1.jpg" alt="Photography Study">
+        </a>
+        <h3>Model Photography</h3>
+        <p>Photography practice with focus on three models.</p>
+    </div>
 
-                <div class="portfolio-item flex-item-grid">
-                    <img src="images/ps800-2.jpg" alt="Light Box"
-    srcset="images/img25smaller2.jpg 640w,
-    images/img50smaller2.jpg 1280w">
-                    <h3>Lightbox</h3>
-                    <p>Lightbox initially created from sketch and transfered to Adobe Illustrator.
-                    Printed using laser cutting and put together into final lightbox with LED lights.
-                    </p>
+    <div class="portfolio-item flex-item-grid">
+        <a href="images/model.jpg">
+            <img src="images/model.jpg" alt="Model 1">
+        </a>
+        <h3>Self Portrait</h3>
+        <p>Self Portrait captured on canon camera and edited via Lightroom.</p>
+    </div>
 
-                </div>
+    <div class="portfolio-item flex-item-grid">
+        <a href="images/michelle.jpg">
+            <img src="images/michelle.jpg" alt="Pet Photography">
+        </a>
+        <h3>Pet Photography</h3>
+        <p>Pet Portrait shot through canon camera and edited on Lightroom.</p>
+    </div>
 
-                <div class="portfolio-item flex-item-grid">
-                    <img src="images/ps800.jpg" alt="Digital Expressionism Study"
-    srcset="images/img25smaller3.jpg 640w,
-    images/img50smaller3.jpg 1280w">
-                    <h3>Study on Whimsy</h3>
-                    <p>A digital expressionist study exploring the boundaries of whimsy and reality. 
-                      Image sourced from personal collection and edited on Adobe Photoshop.
-                    </p>
-                </div>
+    <div class="portfolio-item flex-item-grid">
+        <a href="images/ps800-2.jpg">
+            <img src="images/ps800-2.jpg" alt="Light Box">
+        </a>
+        <h3>Lightbox</h3>
+        <p>Lightbox initially created from sketch and transferred to Adobe Illustrator. Printed using laser cutting and put together into final lightbox with LED lights.</p>
+    </div>
 
-                <div class="portfolio-item flex-item-grid">
-                    <img src="images/luz.png" alt="Light Box">
-                    <h3>Luz Noceda</h3>
-                    <p> Digitial illustration of character Luz Noceda from 
-                        the series 'The OWl House' by Dana Terrace
-                    </p>
+    <div class="portfolio-item flex-item-grid">
+        <a href="images/ps800.jpg">
+            <img src="images/ps800.jpg" alt="Digital Expressionism Study">
+        </a>
+        <h3>Study on Whimsy</h3>
+        <p>A digital expressionist study exploring the boundaries of whimsy and reality. Image sourced from personal collection and edited on Adobe Photoshop.</p>
+    </div>
+
+    <div class="portfolio-item flex-item-grid">
+        <a href="images/luz.png">
+            <img src="images/luz.png" alt="Luz Noceda">
+        </a>
+        <h3>Luz Noceda</h3>
+        <p>Digital illustration of character Luz Noceda from the series 'The Owl House' by Dana Terrace.</p>
+    </div>
+
+</div>
+
 
                 </div>
 
@@ -167,6 +172,13 @@
 
 
 <script src="js/hamburger.js"></script>
+<script src="js/baguetteBox.js"></script>
+<script> 
+    baguetteBox.run(".flex-container-grid", {
+        captions: true
+    })
+</script>
+
 
 </body>
 </html>
